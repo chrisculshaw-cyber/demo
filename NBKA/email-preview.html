@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monthly members' email | NBKA</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&amp;family=Alegreya+Sans:wght@400;700&amp;display=swap">
+<style>
+  /* Mockup of the monthly members' email, shown at a typical inbox width */
+  :root { --page: #EFE6D2; --paper: #FFFFFF; --ink: #3B2614; --muted: #5C4630; --line: #EADFC8; --honey: #F2B84B; --band: #FCE7A9; --link: #7A4512; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --page: #1F160D; color-scheme: dark; } }
+  :root[data-theme="dark"] { --page: #1F160D; color-scheme: dark; }
+  body { margin: 0; background: var(--page); font-family: "Alegreya Sans", Arial, sans-serif; color: var(--ink); line-height: 1.55; }
+  .frame { max-width: 600px; margin: 0 auto; padding: 24px max(12px, env(safe-area-inset-left, 0px)) 48px; }
+  .note { font-size: 14px; color: var(--muted); background: var(--paper); border-radius: 10px; padding: 10px 14px; margin-bottom: 16px; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .note { background: #2A1E12; color: #DCC9A6; } }
+  :root[data-theme="dark"] .note { background: #2A1E12; color: #DCC9A6; }
+  .inbox { font-size: 14px; background: var(--paper); border-radius: 10px 10px 0 0; padding: 12px 16px; border-bottom: 1px solid var(--line); display: grid; gap: 2px; }
+  .inbox span { color: var(--muted); }
+  .mail { background: var(--paper); border-radius: 0 0 10px 10px; overflow: hidden; }
+  .mail-head { background: var(--honey); padding: 20px 24px; display: flex; align-items: center; gap: 14px; }
+  .mail-head img { width: 64px; height: auto; border-radius: 8px; background: #fff; }
+  .mail-head h1 { font-family: "Alegreya", Georgia, serif; font-size: 24px; line-height: 1.1; margin: 0; }
+  .mail-head p { margin: 2px 0 0; font-size: 15px; }
+  .block { padding: 20px 24px; border-bottom: 1px solid var(--line); }
+  h2 { font-family: "Alegreya", Georgia, serif; font-size: 20px; margin: 0 0 8px; }
+  p { margin: 0 0 8px; }
+  a { color: var(--link); font-weight: 700; }
+  .status { background: var(--band); border-radius: 10px; padding: 12px 14px; }
+  .status strong { display: block; }
+  .item { display: grid; grid-template-columns: 96px 1fr; gap: 14px; margin-top: 14px; }
+  .thumb { background: #F9D978; border-radius: 8px; height: 72px; display: flex; align-items: center; justify-content: center; font-size: 12px; color: var(--muted); text-align: center; padding: 4px; }
+  .item h3 { font-size: 17px; margin: 0 0 2px; }
+  .dates { list-style: none; padding: 0; margin: 0; }
+  .dates li { display: grid; grid-template-columns: 64px 1fr; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); }
+  .dates li:first-child { border-top: 0; }
+  .dates b { color: var(--link); }
+  .btn { display: inline-block; background: var(--ink); color: #FFF9EC; text-decoration: none; padding: 10px 18px; border-radius: 999px; margin-top: 6px; }
+  .foot { padding: 18px 24px 24px; font-size: 13px; color: var(--muted); }
+  .ph { background: var(--band); padding: 0 4px; border-radius: 3px; font-weight: 700; }
+</style>
+</head>
+<body>
+<div class="frame">
+  <p class="note">Mockup of the monthly members' email. It's put together automatically from that month's news posts, the hornet status and the events list, then sent through Resend. Example content.</p>
+  <div class="inbox">
+    <div><span>From:</span> Northamptonshire Beekeepers' Association</div>
+    <div><span>Subject:</span> NBKA in December: winter at the apiary, hornet update and the Winter Social</div>
+  </div>
+  <div class="mail">
+    <div class="mail-head">
+      <img src="assets/img/nbka-logo.jpg" alt="NBKA logo" width="64">
+      <div><h1>NBKA monthly news</h1><p>December 2026</p></div>
+    </div>
+
+    <div class="block">
+      <p>Hello <span class="ph">[first name]</span>,</p>
+      <p>Here's what's been happening across the association this month, and what's coming up.</p>
+    </div>
+
+    <div class="block">
+      <h2>Asian hornet status</h2>
+      <div class="status"><strong>Northamptonshire: no confirmed sightings</strong>Updated <span class="ph">[date]</span> by the Asian hornet team. Example status.</div>
+      <p style="margin-top: 10px"><a href="bee-health.html#asian-hornet">What to look for and how to report it</a></p>
+    </div>
+
+    <div class="block">
+      <h2>News</h2>
+      <div class="item"><div class="thumb">Apiary photo</div><div><h3>Winter at the apiary: colonies fed and wrapped</h3><p>All the association colonies went into winter with good stores. <a href="news.html#post-apiary-winter">Read more</a></p></div></div>
+      <div class="item"><div class="thumb">Show photo</div><div><h3>Show season round-up</h3><p>Thank you to everyone who helped on the stand this year. <a href="news.html#post-shows">Read more</a></p></div></div>
+    </div>
+
+    <div class="block">
+      <h2>Coming up</h2>
+      <ul class="dates">
+        <li><b>Dec</b><span>Winter Social · <span class="ph">[date and venue]</span> · <a href="book.html">Book</a></span></li>
+        <li><b>Jan</b><span>Beginners' course begins · Moulton Community Centre</span></li>
+        <li><b>Feb</b><span>Monthly meeting · <span class="ph">[speaker]</span></span></li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <h2>Can you help?</h2>
+      <p>We're looking for members to join the apiary rota next season. No experience needed.</p>
+      <a class="btn" href="get-involved.html">See ways to get involved</a>
+    </div>
+
+    <div class="block">
+      <h2>New for sale</h2>
+      <p>A four-frame extractor and a National brood box, donated to the association. <a href="for-sale.html">See what's for sale</a></p>
+    </div>
+
+    <div class="foot">
+      <p>You're receiving this because you're a member of the Northamptonshire Beekeepers' Association. <a href="members.html">Manage your email preferences</a></p>
+      <p>Registered charity 295593 · <a href="https://www.facebook.com/groups/Northantsbees/">Facebook group</a></p>
+    </div>
+  </div>
+</div>
+</body>
+</html>
