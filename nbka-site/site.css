@@ -834,3 +834,8 @@ em.gold, h1 em, h2 em { font-style: italic; color: var(--gold-text); font-weight
   .header-members { display: none !important; }
   .header-inner { flex-wrap: nowrap; }
 }
+/* Larger desktop menu */
+@media (min-width: 1181px) { .site-nav a { font-size: 1.15rem; } .site-nav ul { gap: 4px 22px; } }
+@media (min-width: 1181px) and (max-width: 1399px) { .site-nav a { font-size: 1.05rem; } .site-nav ul { gap: 4px 16px; } .header-menu { gap: 12px 18px; } }
+@media (min-width: 1181px) { .header-actions { flex: none; } .header-actions .btn { white-space: nowrap; } }
+@media (min-width: 1400px) { .header-inner { gap: 12px 20px; } .site-nav ul { gap: 4px 20px; } .header-menu { gap: 12px 22px; } }
