@@ -839,3 +839,12 @@ em.gold, h1 em, h2 em { font-style: italic; color: var(--gold-text); font-weight
 @media (min-width: 1181px) and (max-width: 1399px) { .site-nav a { font-size: 1.05rem; } .site-nav ul { gap: 4px 16px; } .header-menu { gap: 12px 18px; } }
 @media (min-width: 1181px) { .header-actions { flex: none; } .header-actions .btn { white-space: nowrap; } }
 @media (min-width: 1400px) { .header-inner { gap: 12px 20px; } .site-nav ul { gap: 4px 20px; } .header-menu { gap: 12px 22px; } }
+
+/* Facebook links */
+.topbar-fb svg { width: 15px; height: 15px; }
+.fb-card { display: flex; align-items: center; gap: 12px; margin-top: 6px; padding: 12px 14px; border: 1px solid rgba(30,59,42,.18); border-radius: 12px; background: #fff; color: var(--forest); text-decoration: none; }
+.fb-card:hover { border-color: var(--forest); }
+.fb-card svg { width: 30px; height: 30px; flex: none; padding: 5px; border-radius: 50%; background: #1877F2; color: #fff; }
+.fb-card strong { display: block; }
+.fb-card .m { display: block; font-size: .88rem; color: var(--muted, #5b5b52); }
+@media (max-width: 1180px) { .topbar-fb { display: none !important; } }
