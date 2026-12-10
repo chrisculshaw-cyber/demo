@@ -2,6 +2,15 @@
 (function () {
   document.documentElement.classList.remove("no-js");
 
+  // Demo copy (GitHub Pages or a local file): show a banner so nobody mistakes it for the live site.
+  if (!/northantsbees\.org\.uk$/.test(location.hostname)) {
+    var demo = document.createElement("div");
+    demo.className = "demo-banner";
+    demo.setAttribute("role", "note");
+    demo.textContent = "Draft design for discussion. This is not the live NBKA website, and nothing on it is final.";
+    document.body.insertBefore(demo, document.body.firstChild);
+  }
+
   // Mobile menu
   var header = document.querySelector(".site-header");
   var toggle = document.querySelector(".nav-toggle");
@@ -23,7 +32,7 @@
         return;
       }
       // Demo copy (GitHub Pages or a local file): there is no Worker behind the forms yet.
-      if (/github\.io$/.test(location.hostname) || location.protocol === "file:") {
+      if (!/northantsbees\.org\.uk$/.test(location.hostname)) {
         if (status) { status.textContent = "Demo site: this form will work once the new website goes live."; status.classList.remove("error"); }
         return;
       }
