@@ -159,7 +159,7 @@ a:hover { color: var(--ink); }
   border: 1px solid var(--input-border); border-radius: var(--radius-sm);
   background: var(--surface); color: var(--ink); font: inherit; font-weight: 700; cursor: pointer;
 }
-@media (max-width: 960px) {
+@media (max-width: 1180px) {
   .brand img { height: 72px; }
   .nav-toggle { display: inline-flex; }
   .header-menu { display: none; width: 100%; flex-direction: column; align-items: stretch; padding-block: 8px 16px; }
@@ -428,7 +428,7 @@ legend { font-family: var(--font-display); font-weight: 700; font-size: var(--st
 /* Bigger logo, airier header */
 .brand img { height: 150px; }
 .header-inner { padding-block: 14px; }
-@media (max-width: 960px) { .brand img { height: 92px; } }
+@media (max-width: 1180px) { .brand img { height: 92px; } }
 
 /* Softer cards and painted photo placeholders, used across all pages */
 .card { border: 0 !important; border-radius: 24px; box-shadow: var(--paper-shadow); }
@@ -544,15 +544,15 @@ legend { font-family: var(--font-display); font-weight: 700; font-size: var(--st
 /* Footer: painted edge and softer comb */
 .site-footer { position: relative; }
 .footer-edge { display: block; width: 100%; height: 40px; color: var(--footer); margin-bottom: -1px; }
-@media (min-width: 961px) { .header-menu { flex: 1 1 auto; justify-content: flex-end; flex-wrap: nowrap; } .site-nav ul { flex-wrap: nowrap; gap: 4px 20px; } }
+@media (min-width: 1181px) { .header-menu { flex: 1 1 auto; justify-content: flex-end; flex-wrap: nowrap; } .site-nav ul { flex-wrap: nowrap; gap: 4px 20px; } }
 .wrap.almanac-grid { display: grid; }
 .arch { aspect-ratio: 16 / 11; }
 .involve-cells strong { font-size: 1.3rem; }
 .involve-cells span { font-size: 1rem; }
 .jar-label .status-pill { align-self: center; }
 .brand img { height: 128px; }
-@media (max-width: 960px) { .brand img { height: 84px; } }
-@media (min-width: 961px) { .brand img { height: 150px; } }
+@media (max-width: 1180px) { .brand img { height: 84px; } }
+@media (min-width: 1181px) { .brand img { height: 150px; } }
 
 /* ==========================================================================
    Forest edition: deep green, cream and honey gold; editorial serif
@@ -602,7 +602,7 @@ em.gold, h1 em, h2 em { font-style: italic; color: var(--gold-text); font-weight
 .topbar .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--honey); }
 .site-header { background: var(--bg); border-bottom: 1px solid var(--line); }
 .brand img { height: 96px !important; mix-blend-mode: multiply; }
-@media (max-width: 960px) { .brand img { height: 72px !important; } }
+@media (max-width: 1180px) { .brand img { height: 72px !important; } }
 .site-nav a { font-weight: 600; font-size: 1rem; }
 .site-nav a[aria-current="page"] { border-bottom-color: var(--gold); }
 .swarm-bar { display: none; }
@@ -791,14 +791,14 @@ em.gold, h1 em, h2 em { font-style: italic; color: var(--gold-text); font-weight
 .news-strip-label { background: var(--forest); color: var(--on-forest); }
 .fx-section .wrap.ev-grid, .fx-section .wrap.mem-grid { display: grid; }
 .brand img { height: 112px !important; }
-@media (max-width: 960px) { .brand img { height: 76px !important; } }
+@media (max-width: 1180px) { .brand img { height: 76px !important; } }
 .event-card { text-decoration: none; color: var(--ink); }
 .event-card .text-link { text-decoration: underline; }
 .event-card:hover h2 { text-decoration: underline; text-decoration-color: var(--gold); }
 
 /* Slim home page */
 .now-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, .8fr); gap: 40px; align-items: start; }
-@media (max-width: 960px) { .now-grid { grid-template-columns: 1fr; gap: 32px; } }
+@media (max-width: 1180px) { .now-grid { grid-template-columns: 1fr; gap: 32px; } }
 .col-h { font-size: 1.15rem; font-family: var(--font-body); font-weight: 700; letter-spacing: .02em; }
 .news-list li a { grid-template-columns: minmax(0, 1fr) auto; }
 .join-band { background: var(--forest); color: var(--on-forest); }
@@ -822,3 +822,15 @@ em.gold, h1 em, h2 em { font-style: italic; color: var(--gold-text); font-weight
 
 /* Demo banner (shown only away from northantsbees.org.uk) */
 .demo-banner{background:#8F5E12;color:#fff;text-align:center;font-size:.9rem;line-height:1.4;padding:8px 16px;font-weight:600}
+/* Eight menu items: keep each label on one line, and tighten spacing on smaller laptops */
+@media (min-width: 1181px) { .site-nav a { white-space: nowrap; } }
+@media (min-width: 1181px) and (max-width: 1320px) { .site-nav ul { gap: 4px 16px; } .header-menu { gap: 12px 20px; } .site-nav a { font-size: .95rem; } }
+
+/* Members' area sits in the top bar on desktop, freeing header space for eight menu items */
+.topbar-links { display: inline-flex; flex-wrap: wrap; gap: 4px 28px; }
+.topbar-members { display: none !important; }
+@media (min-width: 1181px) {
+  .topbar-members { display: inline-flex !important; }
+  .header-members { display: none !important; }
+  .header-inner { flex-wrap: nowrap; }
+}
